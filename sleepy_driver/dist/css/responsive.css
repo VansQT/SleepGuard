@@ -1,0 +1,414 @@
+/* ====================
+   RESPONSIVE DESIGN
+   ==================== */
+
+/* ====================
+   TABLET (MAX 1024px)
+   ==================== */
+
+@media (max-width: 1024px) {
+    .container {
+        padding: var(--spacing-lg);
+    }
+
+    .main-content {
+        gap: var(--spacing-lg);
+    }
+
+    .header h1 {
+        font-size: var(--font-size-2xl);
+    }
+}
+
+/* ====================
+   MOBILE LANDSCAPE (MAX 768px)
+   ==================== */
+
+@media (max-width: 768px) {
+    body {
+        padding: var(--spacing-sm);
+    }
+
+    .loading-card {
+        padding: 28px 22px 24px;
+        border-radius: 26px;
+    }
+
+    .loading-logo {
+        width: min(100%, 300px);
+    }
+
+    .loading-subtitle {
+        font-size: var(--font-size-xs);
+        margin-bottom: 18px;
+    }
+
+    .container {
+        padding: var(--spacing-lg);
+        border-radius: var(--radius-lg);
+    }
+
+    .header {
+        margin-bottom: var(--spacing-lg);
+    }
+
+    .header h1 {
+        font-size: var(--font-size-xl);
+        margin-bottom: var(--spacing-xs);
+    }
+
+    .header p {
+        font-size: var(--font-size-xs);
+    }
+
+    .main-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .camera-section {
+        grid-column: auto;
+    }
+
+    canvas {
+        max-width: 300px;
+        margin-bottom: var(--spacing-md);
+    }
+
+    .settings-btn {
+        width: 45px;
+        height: 45px;
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .settings-btn img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .info-box {
+        font-size: 11px;
+        padding: var(--spacing-sm);
+        margin-top: var(--spacing-md);
+    }
+
+    .info-box strong {
+        min-width: 50px;
+    }
+}
+
+/* ====================
+   MOBILE PORTRAIT (MAX 480px)
+   ==================== */
+
+@media (max-width: 480px) {
+    body {
+        padding: var(--spacing-xs);
+    }
+
+    .loading-card {
+        padding: 24px 16px 20px;
+        border-radius: 22px;
+    }
+
+    .loading-kicker {
+        font-size: 10px;
+        letter-spacing: 0.22em;
+    }
+
+    .loading-logo-stage {
+        margin-bottom: 16px;
+    }
+
+    .loading-logo {
+        width: min(100%, 240px);
+    }
+
+    .loading-title {
+        font-size: 22px;
+    }
+
+    .loading-subtitle {
+        font-size: 11px;
+        line-height: 1.6;
+        margin-bottom: 16px;
+    }
+
+    .loading-progress {
+        height: 8px;
+        margin-bottom: 14px;
+    }
+
+    .container {
+        padding: var(--spacing-md);
+        border-radius: var(--radius-lg);
+    }
+
+    .header {
+        margin-bottom: var(--spacing-lg);
+    }
+
+    .header h1 {
+        font-size: var(--font-size-lg);
+        margin-bottom: 5px;
+    }
+
+    .header p {
+        font-size: 11px;
+    }
+
+    .main-content {
+        gap: var(--spacing-md);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .section-title {
+        font-size: var(--font-size-md);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .status-display {
+        padding: var(--spacing-md);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .status-label {
+        font-size: 10px;
+    }
+
+    .status-value {
+        font-size: var(--font-size-xl);
+    }
+
+    button {
+        padding: 10px var(--spacing-sm);
+        font-size: 11px;
+    }
+
+    .btn-primary,
+    .btn-stop,
+    .btn-danger {
+        padding: 12px var(--spacing-sm);
+    }
+
+    canvas {
+        max-width: 100%;
+        margin-bottom: var(--spacing-md);
+    }
+
+    .settings-btn {
+        width: 42px;
+        height: 42px;
+        bottom: 15px;
+        right: 15px;
+        font-size: 18px;
+    }
+
+    .settings-btn img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .info-box {
+        font-size: 10px;
+        padding: var(--spacing-sm) var(--spacing-sm);
+        gap: 5px;
+        margin-top: var(--spacing-md);
+    }
+
+    .info-box strong {
+        min-width: auto;
+        flex-shrink: 0;
+    }
+
+    .modal-content {
+        width: 90%;
+        padding: 30px var(--spacing-md);
+    }
+
+    .modal-content h2 {
+        font-size: 36px;
+    }
+
+    .modal-content p {
+        font-size: var(--font-size-sm);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .settings-modal-content {
+        width: 95%;
+        padding: var(--spacing-md);
+    }
+
+    .settings-modal-content h2 {
+        font-size: var(--font-size-md);
+    }
+
+    .file-input-label {
+        font-size: 10px;
+    }
+
+    input[type="file"] {
+        font-size: 11px;
+    }
+
+    input[type="file"]::file-selector-button {
+        padding: 6px var(--spacing-xs);
+        font-size: 10px;
+        margin-right: 5px;
+    }
+}
+
+/* ====================
+   SMALL DEVICES (MAX 360px)
+   ==================== */
+
+@media (max-width: 360px) {
+    .container {
+        padding: var(--spacing-md);
+    }
+
+    .header h1 {
+        font-size: var(--font-size-lg);
+    }
+
+    .status-value {
+        font-size: var(--font-size-xl);
+    }
+
+    .modal-content {
+        padding: 20px var(--spacing-sm);
+    }
+
+    .modal-content h2 {
+        font-size: 32px;
+        gap: 5px;
+    }
+
+    .modal-content h2 img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .modal button {
+        padding: 10px 20px;
+        font-size: var(--font-size-xs);
+    }
+}
+
+/* ====================
+   LANDSCAPE ORIENTATION
+   ==================== */
+
+@media (max-height: 500px) and (orientation: landscape) {
+    .loading-card {
+        max-width: 560px;
+        padding: 18px 24px 16px;
+    }
+
+    .loading-kicker {
+        margin-bottom: 10px;
+    }
+
+    .loading-logo-stage {
+        margin-bottom: 12px;
+    }
+
+    .loading-logo {
+        width: min(100%, 210px);
+    }
+
+    .loading-title {
+        font-size: 24px;
+    }
+
+    .loading-subtitle {
+        margin-bottom: 14px;
+    }
+
+    .container {
+        padding: var(--spacing-md);
+    }
+
+    .header {
+        margin-bottom: var(--spacing-md);
+    }
+
+    .header h1 {
+        margin-bottom: 5px;
+        font-size: var(--font-size-lg);
+    }
+
+    .main-content {
+        gap: var(--spacing-md);
+        margin-bottom: var(--spacing-sm);
+    }
+
+    canvas {
+        max-width: 200px;
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .info-box {
+        font-size: 11px;
+        margin-top: var(--spacing-sm);
+    }
+}
+
+/* ====================
+   HIGH RESOLUTION (MIN 1920px)
+   ==================== */
+
+@media (min-width: 1920px) {
+    .container {
+        max-width: 1400px;
+        padding: var(--spacing-xl) 60px;
+    }
+
+    .header h1 {
+        font-size: var(--font-size-4xl);
+    }
+
+    .status-value {
+        font-size: 48px;
+    }
+
+    canvas {
+        max-width: 600px;
+    }
+}
+
+/* ====================
+   PRINT STYLES
+   ==================== */
+
+@media print {
+    body {
+        background: var(--neutral-white);
+    }
+
+    .loading-screen {
+        display: none;
+    }
+
+    .app-shell {
+        opacity: 1;
+        transform: none;
+        filter: none;
+    }
+
+    .container {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+
+    .settings-btn {
+        display: none;
+    }
+
+    button {
+        display: none;
+    }
+}

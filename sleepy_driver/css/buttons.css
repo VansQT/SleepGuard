@@ -1,0 +1,180 @@
+/* ====================
+   BUTTON STYLES
+   ==================== */
+
+button {
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-semibold);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    font-family: var(--font-family);
+}
+
+/* ====================
+   PRIMARY BUTTON
+   ==================== */
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-gradient-1) 0%, var(--primary-gradient-2) 100%);
+    color: var(--neutral-white);
+    width: 100%;
+    padding: 14px var(--spacing-md);
+    margin-bottom: var(--spacing-sm);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-primary img {
+    width: 14px;
+    height: 14px;
+    filter: brightness(0) invert(1);
+}
+
+/* ====================
+   SECONDARY BUTTON
+   ==================== */
+
+.btn-secondary {
+    background: var(--neutral-border);
+    color: var(--neutral-dark);
+    width: 100%;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 1px solid var(--neutral-border);
+}
+
+.btn-secondary:hover {
+    background: var(--neutral-light);
+    border-color: var(--primary-gradient-1);
+}
+
+.btn-secondary img {
+    width: 14px;
+    height: 14px;
+}
+
+/* ====================
+   DANGER BUTTON
+   ==================== */
+
+.btn-danger {
+    background: var(--status-sleepy);
+    color: var(--neutral-white);
+    width: 100%;
+    padding: 14px var(--spacing-md);
+    margin-bottom: var(--spacing-sm);
+}
+
+.btn-danger:hover {
+    background: var(--status-sleepy-light);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(255, 107, 107, 0.3);
+}
+
+/* ====================
+   STOP BUTTON (ORANGE)
+   ==================== */
+
+.btn-stop {
+    background: var(--alert-orange);
+    color: var(--neutral-white);
+    width: 100%;
+    padding: 14px var(--spacing-md);
+    margin-bottom: var(--spacing-sm);
+}
+
+.btn-stop:hover {
+    background: var(--alert-orange-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(255, 152, 0, 0.3);
+}
+
+.btn-stop img {
+    width: 16px;
+    height: 16px;
+    filter: brightness(0) invert(1);
+}
+
+/* ====================
+   CLOSE BUTTON (MODAL)
+   ==================== */
+
+.close-settings {
+    float: none;
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-bold);
+    cursor: pointer;
+    color: var(--neutral-gray);
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    transition: color var(--transition-fast);
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+.close-settings:hover {
+    color: var(--neutral-dark);
+}
+
+/* ====================
+   MODAL BUTTON
+   ==================== */
+
+.modal button {
+    background: var(--neutral-white);
+    color: var(--status-sleepy);
+    padding: 14px 40px;
+    font-weight: var(--font-bold);
+    font-size: var(--font-size-md);
+    transition: all var(--transition-fast);
+}
+
+.modal button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* ====================
+   BUTTON SIZING
+   ==================== */
+
+.btn-sm {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: var(--font-size-xs);
+}
+
+.btn-lg {
+    padding: var(--spacing-md) var(--spacing-lg);
+    font-size: var(--font-size-md);
+}
+
+/* ====================
+   BUTTON STATE
+   ==================== */
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+button:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}

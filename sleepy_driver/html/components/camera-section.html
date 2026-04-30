@@ -1,0 +1,43 @@
+<!-- Live Camera Feed Section -->
+<div class="camera-section" style="grid-column: 1 / -1;">
+    <div class="section-title">
+        <span class="icon">
+            <img src="assets/camera.svg" alt="camera">
+        </span>
+        Live Camera Feed
+    </div>
+
+    <!-- Status Display -->
+    <div class="status-display">
+        <div class="status-label">Current Status</div>
+        <div class="status-value" id="status">Ready</div>
+    </div>
+
+    <!-- Camera Controls -->
+    <button class="btn-primary" onclick="startCamera()">
+        <img src="assets/start_camera.svg" alt="start">
+        Start Camera
+    </button>
+
+    <button class="btn-stop" onclick="stopCamera()">
+        <img src="assets/camera.svg" alt="stop">
+        Stop Camera
+    </button>
+
+    <!-- Info Boxes -->
+    <div class="info-box">
+        <strong>
+            <img src="assets/tips.svg" alt="tips">
+            Tip:
+        </strong>
+        Start the camera and remain still for accurate detection. The system will alert you if drowsiness is detected.
+    </div>
+
+    <div class="info-box">
+        <strong>
+            <img src="assets/note.svg" alt="note">
+            Note:
+        </strong>
+        You can upload any audio file (MP3, WAV, OGG) to use as your custom alert sound.
+    </div>
+</div>

@@ -1,0 +1,21 @@
+<!-- Settings/Audio Modal -->
+<div id="settingsModal" class="settings-modal">
+    <div class="settings-modal-content">
+        <h2>
+            <span><img src="assets/speaker.svg" alt="speaker"></span>
+            Alert Sound Settings
+            <button class="close-settings" onclick="closeSettingsModal()">&times;</button>
+        </h2>
+        
+        <div class="file-input-wrapper">
+            <label class="file-input-label">Select Your Alert Sound</label>
+            <input type="file" id="soundFile" accept="audio/*">
+            <div class="selected-file" id="selectedFileName"></div>
+        </div>
+
+        <button class="btn-secondary" onclick="testSound()">
+            <img src="assets/speaker.svg" alt="speaker">
+            Test Sound
+        </button>
+    </div>
+</div>
